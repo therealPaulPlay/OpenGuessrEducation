@@ -13,9 +13,8 @@ function getRoutes(dir, baseRoute = "") {
 		const routePath = path.join(baseRoute, entry.name);
 		const fullPath = path.join(dir, entry.name);
 
-		if (entry.isDirectory()) {
-			routes.push(...getRoutes(fullPath, routePath));
-		} else if (entry.name === "+page.svelte") {
+		if (entry.isDirectory()) routes.push(...getRoutes(fullPath, routePath));
+		else if (entry.name === "+page.svelte") {
 			const route = ("/" + routePath.replace(/\+page\.svelte$/, "")).replace(/\/$/, "") || "/";
 			// Skip dynamic routes like /my-route/[varName]
 			if (!route.includes("[")) routes.push(route);

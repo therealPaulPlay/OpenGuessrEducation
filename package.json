@@ -5,7 +5,7 @@
 		"generate-sitemap": "node ./scripts/generate-sitemap.js",
 		"generate-quiz-metadata": "node ./scripts/generate-quiz-metadata.js",
 		"dev": "vite dev --port 3000 --host",
-		"build": "npm run generate-quiz-metadata && vite build && npm run generate-sitemap",
+		"build": "npm run generate-quiz-metadata && npm run generate-sitemap && vite build",
 		"preview": "vite preview"
 	},
 	"devDependencies": {
