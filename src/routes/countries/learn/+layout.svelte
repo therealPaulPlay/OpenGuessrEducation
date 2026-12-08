@@ -40,8 +40,10 @@
 
 	let childrenContainer = $state();
 
+	let jsonDataLoaded = false;
+
 	async function fetchJsonData() {
-		if (telephonePrefixes && topLevelDomains) return; // if everything is already loaded, skip
+		if (jsonDataLoaded) return;
 		try {
 			[countryCodes, telephonePrefixes, topLevelDomains, countryLanguages, populationData, countryGDP, allVideos] =
 				await Promise.all([
@@ -53,18 +55,23 @@
 					fetch("/json/country-data/country-gdp.json").then((response) => response.json()),
 					fetch("/json/country-data/country-videos.json").then((response) => response.json()),
 				]);
+			jsonDataLoaded = true;
 		} catch (error) {
 			console.error("Failed to fetch country json files:", error);
 		}
 	}
 
+	let latestMetasRequest = 0;
+
 	async function fetchMetas(countryName) {
+		metas = {};
+		const requestId = ++latestMetasRequest;
 		try {
 			countryName = countryName.toLowerCase().replaceAll(" ", "_");
 			const response = await fetch("https://geometas.com/api/metas/countries/" + countryName);
 			if (!response.ok) throw new Error(response.status);
 			const jsonResponse = await response.json();
-			metas = jsonResponse;
+			if (requestId === latestMetasRequest) metas = jsonResponse;
 		} catch (error) {
 			console.error("Failed to fetch metas from Geometas:", error);
 		}
@@ -98,8 +105,8 @@
 <article class="container mx-auto py-6 max-w-3xl">
 	<GoBack href="/countries/" />
 
-	{#key page.url.pathname}
-		{#if countryName}
+	{#key countryName}
+		{#if !jsonDataLoading && countryName}
 			<Map
 				region={countryName}
 				singleCountryRegion={countryName}
@@ -107,6 +114,8 @@
 				showPoints={true}
 				class="rounded-2xl!"
 			/>
+		{:else}
+			<div class="skeleton rounded-2xl h-[25vh] opacity-75"></div>
 		{/if}
 	{/key}
 
@@ -169,9 +178,9 @@
 	</article>
 
 	{#if childHasNoContent}
-		<ArticleTip class="my-4!"
-			>There is no article for {countryName} yet. Feel free to edit this page and submit one.</ArticleTip
-		>
+		<ArticleTip class="my-4!">
+			There is no article for {countryName} yet. Feel free to edit this page and submit one.
+		</ArticleTip>
 	{/if}
 
 	<div class="divider mt-8"></div>
@@ -201,9 +210,9 @@
 					</div>
 				</div>
 			{/each}
-			<ArticleTip class="w-full my-0!"
-				>Powered by <a class="text-secondary" href="https://geometas.com" target="_blank">Geometas</a>.</ArticleTip
-			>
+			<ArticleTip class="w-full my-0!">
+				Powered by <a class="text-secondary" href="https://geometas.com" target="_blank">Geometas</a>.
+			</ArticleTip>
 		{:else}
 			<p>There are no featured metas for this country.</p>
 		{/if}

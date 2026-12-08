@@ -1435,10 +1435,10 @@
 	},
 	"Argentina": {
 		"center": {
-			"lat": -38.4161,
-			"long": -63.6167
+			"lat": -38.6911,
+			"long": -63.5208
 		},
-		"zoom": 3
+		"zoom": 2
 	},
 	"Armenia": {
 		"center": {
@@ -1582,10 +1582,10 @@
 	},
 	"Burundi": {
 		"center": {
-			"lat": -3.3731,
-			"long": 29.9189
+			"lat": -3.4249,
+			"long": 29.8893
 		},
-		"zoom": 6
+		"zoom": 10.5
 	},
 	"Cambodia": {
 		"center": {
@@ -1603,22 +1603,28 @@
 	},
 	"Canada": {
 		"center": {
-			"lat": 56.1304,
-			"long": -106.3468
+			"lat": 60.0844,
+			"long": -98.3404
 		},
-		"zoom": 3
+		"zoom": 1.5
 	},
 	"Cape Verde": {
 		"center": {
 			"lat": 16.002,
 			"long": -24.0132
 		},
-		"zoom": 10
+		"zoom": 10,
+		"points": {
+			"Cape Verde": {
+				"lat": 16.002,
+				"long": -24.0132
+			}
+		}
 	},
 	"Central African Republic": {
 		"center": {
-			"lat": 4.3947,
-			"long": 18.5549
+			"lat": 6.7251,
+			"long": 20.9162
 		},
 		"zoom": 6
 	},
@@ -1931,17 +1937,17 @@
 	},
 	"India": {
 		"center": {
-			"lat": 20.5937,
-			"long": 78.9629
+			"lat": 22.4064,
+			"long": 82.7882
 		},
-		"zoom": 4
+		"zoom": 2.5
 	},
 	"Indonesia": {
 		"center": {
-			"lat": -0.7893,
-			"long": 113.9213
+			"lat": -2.4636,
+			"long": 118.164
 		},
-		"zoom": 5
+		"zoom": 3.5
 	},
 	"Iran": {
 		"center": {
@@ -1994,8 +2000,8 @@
 	},
 	"Taiwan": {
 		"center": {
-			"lat": 28.2048,
-			"long": 128.2529
+			"lat": 23.6435,
+			"long": 121.0296
 		},
 		"zoom": 5
 	},
@@ -2008,17 +2014,17 @@
 	},
 	"Kosovo": {
 		"center": {
-			"lat": 42.66,
-			"long": 21.16
+			"lat": 42.564,
+			"long": 20.9234
 		},
-		"zoom": 6
+		"zoom": 12
 	},
 	"Kazakhstan": {
 		"center": {
-			"lat": 48.0196,
-			"long": 66.9237
+			"lat": 48.5555,
+			"long": 66.9139
 		},
-		"zoom": 5
+		"zoom": 3.5
 	},
 	"Kenya": {
 		"center": {
@@ -2064,10 +2070,10 @@
 	},
 	"Lebanon": {
 		"center": {
-			"lat": 33.8547,
-			"long": 35.8623
+			"lat": 33.8705,
+			"long": 35.869
 		},
-		"zoom": 6
+		"zoom": 12
 	},
 	"Lesotho": {
 		"center": {
@@ -2133,8 +2139,8 @@
 	},
 	"Malaysia": {
 		"center": {
-			"lat": 4.2105,
-			"long": 101.9758
+			"lat": 3.8559,
+			"long": 109.6337
 		},
 		"zoom": 5
 	},
@@ -2196,7 +2202,13 @@
 			"lat": -20.348404,
 			"long": 57.552152
 		},
-		"zoom": 7
+		"zoom": 7,
+		"points": {
+			"Mauritius": {
+				"lat": -20.348404,
+				"long": 57.552152
+			}
+		}
 	},
 	"Mexico": {
 		"center": {
@@ -2254,15 +2266,15 @@
 	},
 	"Morocco": {
 		"center": {
-			"lat": 31.7919,
-			"long": -7.0926
+			"lat": 28.836,
+			"long": -9.0721
 		},
-		"zoom": 6
+		"zoom": 4.5
 	},
 	"Western Sahara": {
 		"center": {
-			"lat": 27.7919,
-			"long": -7.0926
+			"lat": 24.3723,
+			"long": -12.8629
 		},
 		"zoom": 6
 	},
@@ -2275,10 +2287,10 @@
 	},
 	"Myanmar": {
 		"center": {
-			"lat": 21.9162,
-			"long": 95.956
+			"lat": 19.3934,
+			"long": 96.742
 		},
-		"zoom": 5
+		"zoom": 4
 	},
 	"Namibia": {
 		"center": {
@@ -2364,10 +2376,10 @@
 	},
 	"Norway": {
 		"center": {
-			"lat": 60.472,
-			"long": 8.4689
+			"lat": 65.4395,
+			"long": 18.1424
 		},
-		"zoom": 5
+		"zoom": 2.5
 	},
 	"Oman": {
 		"center": {
@@ -2475,10 +2487,10 @@
 	},
 	"Rwanda": {
 		"center": {
-			"lat": -1.9403,
-			"long": 29.8739
+			"lat": -2.0265,
+			"long": 29.9199
 		},
-		"zoom": 6
+		"zoom": 13
 	},
 	"Saint Kitts and Nevis": {
 		"center": {
@@ -2621,10 +2633,10 @@
 	},
 	"Slovenia": {
 		"center": {
-			"lat": 46.1512,
-			"long": 14.9955
+			"lat": 46.1569,
+			"long": 15.131
 		},
-		"zoom": 6
+		"zoom": 11.5
 	},
 	"Solomon Islands": {
 		"center": {
@@ -2641,8 +2653,8 @@
 	},
 	"Somalia": {
 		"center": {
-			"lat": 5.1521,
-			"long": 46.1996
+			"lat": 9.7339,
+			"long": 45.7529
 		},
 		"zoom": 6
 	},
@@ -2662,8 +2674,8 @@
 	},
 	"North Korea": {
 		"center": {
-			"lat": 35.9078,
-			"long": 127.7669
+			"lat": 40.379,
+			"long": 127.5223
 		},
 		"zoom": 5
 	},
@@ -2690,10 +2702,10 @@
 	},
 	"Sudan": {
 		"center": {
-			"lat": 12.8628,
-			"long": 30.2176
+			"lat": 15.2276,
+			"long": 30.1737
 		},
-		"zoom": 6
+		"zoom": 5
 	},
 	"Suriname": {
 		"center": {
@@ -2704,10 +2716,10 @@
 	},
 	"Sweden": {
 		"center": {
-			"lat": 60.1282,
-			"long": 18.6435
+			"lat": 63.0323,
+			"long": 17.4656
 		},
-		"zoom": 5
+		"zoom": 2.5
 	},
 	"Switzerland": {
 		"center": {
@@ -2739,8 +2751,8 @@
 	},
 	"Thailand": {
 		"center": {
-			"lat": 15.87,
-			"long": 100.9925
+			"lat": 13.1649,
+			"long": 101.4814
 		},
 		"zoom": 5
 	},
@@ -2753,8 +2765,8 @@
 	},
 	"Ivory Coast": {
 		"center": {
-			"lat": 8.6195,
-			"long": 0.8248
+			"lat": 7.4427,
+			"long": -5.5819
 		},
 		"zoom": 5
 	},

@@ -53,7 +53,7 @@
 	Detect Arabic by recognizing the script's right-to-left orientation and its elegant, connected letters.
 </ArticleTip>
 
-<Map region="Arabic alphabet" interactive={true} showLabels={true} minLabelZoom="3" />
+<Map region="Arabic Alphabet" interactive={true} showLabels={true} minLabelZoom="3" />
 
 <p class="text-center mt-2">Countries that use the Arabic alphabet.</p>
 
