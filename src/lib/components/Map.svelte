@@ -19,6 +19,7 @@
 		notHighlightedColor = "rgba(125,125,125, 0.2)",
 		dynamicHeight = false,
 		smallDynamicHeight = false,
+		strokeOnlyOnHighlighted = false,
 		showPoints = false,
 		hueRotateDegree = 0,
 		topoJsonName = "topojson-world-110m",
@@ -267,6 +268,7 @@
 			const topology = await response.json();
 
 			let featureData;
+
 			// Check if 'topology.objects.countries' exists (TopoJSON format)
 			const regionObjects =
 				topology?.objects?.countries ||
@@ -671,8 +673,8 @@
 						<path
 							d={feature.d}
 							fill={feature.flashColor || feature.color || "var(--color-accent)"}
-							stroke={countryOutlineColor}
-							stroke-width="0.5"
+							stroke={feature.isHighlighted || !strokeOnlyOnHighlighted ? countryOutlineColor : "transparent"}
+							stroke-width={1}
 							vector-effect="non-scaling-stroke"
 							onclick={(event) => handleRegionClick(feature, event)}
 							onmouseenter={() => (feature.isHovered = true)}

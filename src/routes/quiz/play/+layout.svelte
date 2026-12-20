@@ -85,7 +85,7 @@
 	{@render children?.()}
 
 	<!-- Similar quizzes section -->
-	<h3 class="text-2xl font-bold mt-12 mb-4">Similar quizzes:</h3>
+	<h3 class="text-2xl font-bold mt-12 mb-4">Similar quizzes</h3>
 	<div class="flex flex-wrap justify-start items-stretch gap-5 overflow-visible pb-5">
 		{#if loading}
 			<p>Loading quizzes...</p>

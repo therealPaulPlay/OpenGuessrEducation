@@ -125,7 +125,7 @@
 	<h1 class="text-5xl font-bold mb-8">Discover quizzes</h1>
 
 	<div class="mb-8">
-		<h2 class="text-2xl font-semibold mb-4">By continent:</h2>
+		<h2 class="text-2xl font-semibold mb-4">Filter continent</h2>
 		<div class="w-fit max-sm:mask-x-from-93% max-sm:mask-x-to-100% mr-auto max-w-full max-sm:-ml-2">
 			<div class="flex gap-2 overflow-x-auto overflow-y-hidden max-sm:px-2">
 				{#each allTags as tag}
@@ -169,7 +169,8 @@
 									region={quiz.region}
 									width={192}
 									height={120}
-									countryOutlineColor="var(--color-secondary)"
+									countryOutlineColor={category.name === "regions" ? undefined : "var(--color-secondary)"}
+									strokeOnlyOnHighlighted={true}
 									hueRotateDegree={index * 30}
 									topoJsonName={!quiz.topoJson && category.name !== "countries" && category.name !== "satellite"
 										? "topojson-world-compressed"
