@@ -2,7 +2,7 @@
 	<nav class="grid grid-flow-col gap-4">
 		<a class="link link-hover" href="https://openguessr.com/legal">Legal</a>
 		<a class="link link-hover text-nowrap" href="https://openguessr.com">Play OpenGuessr</a>
-		<a class="link link-hover" href="https://paulplay.studio/imprint">Imprint</a>
+		<a class="link link-hover" href="https://paulplay.studio/company-information">Company</a>
 	</nav>
 	<nav>
 		<div class="grid grid-flow-col gap-4">
