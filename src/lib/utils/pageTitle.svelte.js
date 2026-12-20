@@ -1,6 +1,4 @@
-// A .svelte.js file is the same as a js file, except that Svelte Runes can be used.
-
-// $state holds the reactive title value
+// Reactive title value
 export const titleState = $state({
 	mainTitle: "", // e.g., "Driving Side"
 	homeTitle: "Geography Quizzes & Guides | OpenGuessr Education",

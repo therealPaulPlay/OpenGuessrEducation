@@ -4,7 +4,6 @@
 	import Map from "$lib/components/Map.svelte";
 	import QuizResult from "./QuizResult.svelte";
 	import { playSound } from "$lib/utils/playSound";
-
 	import * as Icon from "svelte-flag-icons";
 
 	let { region = "World", zoom = 1, minLabelZoom = 1, topoJsonName = undefined } = $props();

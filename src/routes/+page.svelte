@@ -13,7 +13,7 @@
 </script>
 
 <article class="container mx-auto py-8 max-md:pt-0 max-md:-mt-5">
-	<!-- Hero Section -->
+	<!-- Hero section -->
 	<div class="mt-6">
 		<div class="mx-auto text-center relative h-15 lg:h-42">
 			<h1
@@ -35,7 +35,7 @@
 		</div>
 	</div>
 
-	<!-- Feature Cards -->
+	<!-- Feature cards -->
 	<div class="flex flex-wrap gap-8 mb-8">
 		<div
 			class="card shadow-sm/5 border border-accent hover:shadow-xl rounded-lg transition-all hover:-translate-y-1 flex-1 min-w-80"
@@ -104,7 +104,7 @@
 		</div>
 	</div>
 
-	<!-- Features Section -->
+	<!-- Features section -->
 	<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-8 mb-8">
 		<div class="text-center group border border-accent p-8 rounded-lg shadow-sm/5">
 			<h3 class="text-xl font-semibold mb-3">Around the globe</h3>

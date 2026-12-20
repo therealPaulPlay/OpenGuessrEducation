@@ -16,16 +16,23 @@
 
 	$effect(() => {
 		const currentPath = $page.url.pathname;
-		if (currentPath === "/") {
-			activeButton = "home";
-		} else if (currentPath === "/get-started") {
-			activeButton = "get-started";
-		} else if (currentPath.startsWith("/guides")) {
-			activeButton = "guides";
-		} else if (currentPath.startsWith("/quiz")) {
-			activeButton = "quiz";
-		} else if (currentPath.startsWith("/countries")) {
-			activeButton = "countries";
+
+		switch (true) {
+			case currentPath === "/":
+				activeButton = "home";
+				break;
+			case currentPath === "/get-started":
+				activeButton = "get-started";
+				break;
+			case currentPath.startsWith("/guides"):
+				activeButton = "guides";
+				break;
+			case currentPath.startsWith("/quiz"):
+				activeButton = "quiz";
+				break;
+			case currentPath.startsWith("/countries"):
+				activeButton = "countries";
+				break;
 		}
 	});
 
@@ -47,7 +54,7 @@
 				<img
 					src="/assets/home/openguessr_icon.png"
 					alt="OpenGuessr Logo"
-					class="w-16 h-16 rounded p-2 bg-gradient-to-br from-base-200 to-secondary/10 border border-accent/50 shadow-sm/5 active:shadow-none transition active:translate-y-0.5"
+					class="w-20 h-20 rounded transition active:translate-y-0.5"
 				/>
 			</a>
 		</div>
@@ -60,29 +67,37 @@
 					<a
 						class="btn normal-case text-lg {activeButton === 'home' ? 'btn-primary text-white' : ''}"
 						href="/"
-						onclick={() => switchSelection("home")}>Home</a
+						onclick={() => switchSelection("home")}
 					>
+						Home
+					</a>
 				</li>
 				<li>
 					<a
 						class="btn normal-case text-lg {activeButton === 'quiz' ? 'btn-primary text-white' : ''}"
 						href="/quiz"
-						onclick={() => switchSelection("quiz")}>Quizzes</a
+						onclick={() => switchSelection("quiz")}
 					>
+						Quizzes
+					</a>
 				</li>
 				<li>
 					<a
 						class="btn normal-case text-lg {activeButton === 'guides' ? 'btn-primary text-white' : ''}"
 						href="/guides"
-						onclick={() => switchSelection("guides")}>Guides</a
+						onclick={() => switchSelection("guides")}
 					>
+						Guides
+					</a>
 				</li>
 				<li>
 					<a
 						class="btn normal-case text-lg {activeButton === 'countries' ? 'btn-primary text-white' : ''}"
 						href="/countries"
-						onclick={() => switchSelection("countries")}>Countries</a
+						onclick={() => switchSelection("countries")}
 					>
+						Countries
+					</a>
 				</li>
 				<div class="divider">OR</div>
 				<li>
