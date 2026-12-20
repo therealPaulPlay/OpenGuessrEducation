@@ -169,7 +169,8 @@
 									region={quiz.region}
 									width={192}
 									height={120}
-									countryOutlineColor="var(--color-secondary)"
+									countryOutlineColor={category.name === "regions" ? undefined : "var(--color-secondary)"}
+									strokeOnlyOnHighlighted={true}
 									hueRotateDegree={index * 30}
 									topoJsonName={!quiz.topoJson && category.name !== "countries" && category.name !== "satellite"
 										? "topojson-world-compressed"
